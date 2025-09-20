@@ -5,7 +5,7 @@
 - 🔐 Reentrancy protection, pausability, emergency mode  
 - 💸 Fee-managed agent creation + 50/50 revenue split  
 - 🧾 Attestations & basic reputation scoring  
-- 🧩 Minimal IERC8004-style compatibility (stubbed `registerAgent`)
+- 🧩 Minimal IERC8804-style compatibility (stubbed `registerAgent`)
 
 > **Network/Token-agnostic:** You configure the ERC20 token used for fees and payments at deployment.
 
